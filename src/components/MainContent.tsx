@@ -1,5 +1,3 @@
-import React from 'react';
-
 interface MainContentProps {
   selectedProvinceName?: string;
   selectedRegencyName?: string;
